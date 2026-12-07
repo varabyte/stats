@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/varabyte/kotter,34,29
+/varabyte/kotter/discussions,9,4
+/varabyte/kotter/issues,4,3
+/varabyte/kotter/pulls,3,2
+/varabyte/kotter/blob/main/LICENSE,2,2
+/varabyte/kotter/discussions/categories/q-a,2,2
+/varabyte/kotter/actions/metrics/usage,1,1
+/varabyte/kotter/actions/workflows/generate-docs.yaml,1,1
+/varabyte/kotter/blob/main/README.md,1,1
+/varabyte/kotter/blob/main/examples/mosaic/robot/src/main/kotlin/main.kt,1,1
