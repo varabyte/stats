@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/varabyte/kobweb-templates,4,4
+/varabyte/kobweb-templates/tree/main/examples/todo,4,4
+/varabyte/kobweb-templates/tree/main/examples/todo/default,4,3
+/varabyte/kobweb-templates/tree/main/examples/todo/default/site,4,3
+/varabyte/kobweb-templates/tree/main/app,3,3
+/varabyte/kobweb-templates/pulls,2,2
+/varabyte/kobweb-templates/tree/main/examples/todo/default/site/src,2,2
+/varabyte/kobweb-templates/tree/main/examples/todo/default/site/src/jsMain,2,2
+/varabyte/kobweb-templates/tree/main/examples/todo/default/site/src/jsMain/kotlin/todo,2,2
+/varabyte/kobweb-templates/blob/main/app/default/site/src/site/AppStyles.kt.ftl,2,1
