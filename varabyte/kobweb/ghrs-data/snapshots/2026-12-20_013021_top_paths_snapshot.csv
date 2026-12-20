@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/varabyte/kobweb,129,71
+/varabyte/kobweb/issues,36,20
+/varabyte/kobweb/actions/workflows/publish.yml,26,1
+/varabyte/kobweb/actions,20,2
+/varabyte/kobweb/pulls,19,8
+/varabyte/kobweb/releases/tag/v0.26.0,12,10
+/varabyte/kobweb/commits/dev,12,3
+/varabyte/kobweb/tree/dev,10,5
+/varabyte/kobweb/actions/workflows/publish-docs.yml,10,1
+/varabyte/kobweb/releases,6,5
