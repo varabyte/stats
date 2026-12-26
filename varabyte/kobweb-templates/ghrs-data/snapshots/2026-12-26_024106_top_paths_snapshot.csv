@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/varabyte/kobweb-templates/tree/main/examples/todo,4,4
+/varabyte/kobweb-templates/tree/main/examples/todo/default,3,3
+/varabyte/kobweb-templates/tree/main/examples/todo/default/kotlin-js-store,3,3
+/varabyte/kobweb-templates/tree/main/examples/todo/default/site,2,2
+/varabyte/kobweb-templates/blob/main/examples/todo/default/site/build.gradle.kts.ftl,1,1
+/varabyte/kobweb-templates/blob/main/examples/todo/default/site/src/jsMain/kotlin/todo/components/widgets/TodoStyles.kt,1,1
+/varabyte/kobweb-templates/tree/75ffb810c8ac37f11fd1ea87824112acb0ad610b,1,1
+/varabyte/kobweb-templates/tree/75ffb810c8ac37f11fd1ea87824112acb0ad610b/examples,1,1
+/varabyte/kobweb-templates/tree/main/examples/todo/default/site/src,1,1
+/varabyte/kobweb-templates/tree/main/examples/todo/default/site/src/jsMain,1,1
