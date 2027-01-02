@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/varabyte/kobweb,126,84
+/varabyte/kobweb/issues,33,7
+/varabyte/kobweb/pulls,30,27
+/varabyte/kobweb/releases/tag/v0.26.0,19,16
+/varabyte/kobweb/releases,11,11
+/varabyte/kobweb/issues/809,11,4
+/varabyte/kobweb/blob/main/COMPATIBILITY.md,8,8
+/varabyte/kobweb/tree/v0.26.0/tools/gradle-plugins/extensions/bundlers,8,7
+/varabyte/kobweb/blob/main/build.gradle.kts,7,7
+/varabyte/kobweb/issues/595,7,5
